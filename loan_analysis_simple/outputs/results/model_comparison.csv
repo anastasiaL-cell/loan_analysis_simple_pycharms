@@ -1,0 +1,6 @@
+Modell,Train F1,Test Accuracy,Test Precision,Test Recall,Test F1,Train-Test-Differenz
+XGBoost,0.9521,0.8039,0.7975,0.8039,0.7993,0.1528
+Gradient Boosting,0.939,0.8039,0.7951,0.8039,0.7933,0.1457
+Support Vector Machine,0.8193,0.7745,0.7682,0.7745,0.7706,0.0487
+Random Forest,1.0,0.7647,0.7699,0.7647,0.767,0.233
+Logistische Regression,0.7427,0.7549,0.7693,0.7549,0.7603,-0.0176

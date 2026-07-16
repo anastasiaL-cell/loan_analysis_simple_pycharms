@@ -1,0 +1,10 @@
+Bestes Modell: XGBoost
+
+              precision    recall  f1-score   support
+
+   Abgelehnt       0.68      0.59      0.63        29
+   Genehmigt       0.84      0.89      0.87        73
+
+    accuracy                           0.80       102
+   macro avg       0.76      0.74      0.75       102
+weighted avg       0.80      0.80      0.80       102
