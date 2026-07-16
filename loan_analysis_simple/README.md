@@ -21,7 +21,8 @@ loan_analysis_simple/
 │   ├── 01_data_overview.ipynb
 │   ├── 02_data_cleaning.ipynb
 │   ├── 03_eda.ipynb
-│   └── 04_modeling.ipynb
+│   ├── 04_modeling.ipynb
+│   └── 05_hyperparameter_tuning.ipynb
 │
 ├── outputs/
 │   ├── models/
